@@ -8,8 +8,8 @@ AI 코딩 툴(Claude Code, Codex, Antigravity 등)의 지침·메모리·설정�
 ## 설치
 
 ```
-npx skills add <owner>/ai-express-skills --skill ai-setup-save
-npx skills add <owner>/ai-express-skills --skill ai-setup-restore
+npx skills add mangodizet/ai-express-skills --skill ai-setup-save
+npx skills add mangodizet/ai-express-skills --skill ai-setup-restore
 ```
 
 설치 후 Claude Code에서 `/ai-setup-save`, `/ai-setup-restore`로 실행할 수 있습니다.
